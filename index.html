@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Airbench — Data Science &amp; Native Systems</title>
+  <meta name="description" content="Airbench — Data Science & Analytics student at Atatürk University building low-overhead Rust native desktop tools (AirNotch), IoT + ML systems, and cybersecurity projects." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand" aria-label="Airbench Home">
+        <svg class="brand-logo" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true">
+          <defs>
+            <linearGradient id="navG" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#00AEEF"/>
+              <stop offset="100%" stop-color="#EAB308"/>
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="14" fill="#091D38" stroke="#00AEEF" stroke-opacity="0.35" stroke-width="2"/>
+          <path d="M 32 12 L 50 45 L 41.5 45 L 37.2 36 L 26.8 36 L 22.5 45 L 14 45 Z M 32 24 L 28.8 31 L 35.2 31 Z" fill="#F8FAFC" fill-rule="evenodd"/>
+          <rect x="14" y="49" width="36" height="4" rx="2" fill="url(#navG)"/>
+        </svg>
+        <span class="brand-name">AIRBENCH</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#airnotch" data-i18n="nav_flagship">AirNotch</a>
+        <a href="#projects" data-i18n="nav_projects">Selected Work</a>
+        <a href="#stack" data-i18n="nav_stack">Stack</a>
+        <a href="https://github.com/Airbench" target="_blank" rel="noopener">GitHub</a>
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">TR</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        <span data-i18n="hero_badge">Data Science &amp; Analytics · Atatürk University</span>
+      </div>
+      <h1 class="hero-title" data-i18n="hero_title">
+        Building <span class="grad-text">low-overhead native tools</span> &amp; predictive IoT/ML systems.
+      </h1>
+      <p class="hero-sub" data-i18n="hero_sub">
+        I focus on zero-bloat systems engineering in Rust, end-to-end data science &amp; embedded telemetry, and practical cybersecurity research.
+      </p>
+      <div class="hero-actions">
+        <a id="heroDownload" href="https://github.com/Airbench/AirNotch/releases/latest" target="_blank" rel="noopener" class="btn btn-primary">
+          <span data-i18n="cta_download">Download AirNotch</span>
+          <span id="heroVersion" class="pill-ver">v2.2.3</span>
+        </a>
+        <a href="https://github.com/Airbench" target="_blank" rel="noopener" class="btn btn-secondary" data-i18n="cta_github">
+          View GitHub Profile →
+        </a>
+      </div>
+
+      <div class="terminal-card" aria-label="Developer profile summary">
+        <div class="term-bar">
+          <span class="t-dot c1"></span>
+          <span class="t-dot c2"></span>
+          <span class="t-dot c3"></span>
+          <span class="term-title">airbench@github — ~/workspace</span>
+        </div>
+        <div class="term-body">
+          <div><span class="k">Study   </span> <span class="sep">:</span> <span class="v">Data Science &amp; Analytics · Atatürk University</span></div>
+          <div><span class="k">Focus   </span> <span class="sep">:</span> <span class="v">Native Systems · IoT &amp; Machine Learning · Cybersecurity</span></div>
+          <div><span class="k">Stack   </span> <span class="sep">:</span> <span class="v">Rust · Python · TypeScript · C/C++ · KiCad</span></div>
+          <div><span class="k">Flagship</span> <span class="sep">:</span> <span class="v accent">AirNotch</span> <span class="muted">(~1.4 MB Rust + Win32 + Direct2D)</span><span class="cursor"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship: AirNotch -->
+    <section id="airnotch" class="section container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="flagship_eyebrow">FLAGSHIP OPEN-SOURCE PROJECT</span>
+        <h2>AirNotch</h2>
+        <p data-i18n="flagship_desc">
+          Ultra-lightweight (~1.4 MB, zero external DLL dependencies) native Windows 10/11 desktop notch &amp; floating island written from scratch in Rust + Win32 + Direct2D.
+        </p>
+      </div>
+
+      <div class="metrics-strip">
+        <div class="metric-box">
+          <span class="m-val">~1.4 MB</span>
+          <span class="m-lbl" data-i18n="m_size">Single Native Binary</span>
+        </div>
+        <div class="metric-box">
+          <span class="m-val">11</span>
+          <span class="m-lbl" data-i18n="m_tabs">Modular Tabs</span>
+        </div>
+        <div class="metric-box">
+          <span class="m-val">60–360 Hz</span>
+          <span class="m-lbl" data-i18n="m_vsync">Hardware VSync</span>
+        </div>
+        <div class="metric-box">
+          <span id="statRelease" class="m-val gold">v2.2.3</span>
+          <span class="m-lbl" data-i18n="m_release">Latest Release</span>
+        </div>
+      </div>
+
+      <div class="feature-grid">
+        <article class="card">
+          <h3 data-i18n="f1_t">Media, Lyrics &amp; 5-Band EQ</h3>
+          <p data-i18n="f1_d">SMTC controls, LRCLIB live synced lyrics with Karaoke mode, Windows 11 Live Captions bridge, and per-app audio mixer.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="f2_t">OLE File Shelf &amp; App Vault</h3>
+          <p data-i18n="f2_d">Drag-and-drop staging shelf with 1-click JPG/PNG/PDF/ZIP/Base64 actions, plus native UWP/EXE/URL quick launcher.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="f3_t">Driverless NVML Thermal Control</h3>
+          <p data-i18n="f3_d">Anti-cheat-friendly GPU telemetry (Temp / Fan / Watt / MHz), Power Modes, CPU Cap (60–100%), and 1-click RAM Trim.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="f4_t">Multi-Engine Quick Console</h3>
+          <p data-i18n="f4_d">Run 0 ms Rust math/hex expressions (=), PowerShell (PS), Python (PY), and Node.js (JS) directly inside the notch.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="f5_t">Smart Bluetooth &amp; Privacy HUD</h3>
+          <p data-i18n="f5_d">Native Apple AirPods &amp; Beats BLE L/R/Case battery decoder, animated device pop-ups, and live camera/mic privacy dots.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="f6_t">Streamer, Gaming &amp; EN/TR UI</h3>
+          <p data-i18n="f6_d">OBS-invisible capture exclusion, full-screen click-through Gaming Mode, instant EN/TR switching, and SHA-256 self-updater.</p>
+        </article>
+      </div>
+
+      <div class="install-box">
+        <div class="install-left">
+          <span class="install-lbl" data-i18n="install_lbl">Quick install via Scoop (PowerShell)</span>
+          <code id="scoopCmd">scoop bucket add airnotch https://github.com/Airbench/AirNotch; scoop install airnotch</code>
+        </div>
+        <div class="install-actions">
+          <button id="copyScoop" class="btn btn-small" type="button" data-i18n="btn_copy">Copy</button>
+          <a href="https://github.com/Airbench/AirNotch" target="_blank" rel="noopener" class="btn btn-small btn-outline" data-i18n="btn_repo">Source Code</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work (Private / R&D) -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="work_eyebrow">SELECTED R&amp;D &amp; PRIVATE SYSTEMS</span>
+        <h2 data-i18n="work_title">IoT, Machine Learning &amp; Hardware</h2>
+      </div>
+
+      <div class="two-col">
+        <article class="card project-card">
+          <div class="card-top">
+            <h3>Industrial IoT Early Warning</h3>
+            <span class="tag tag-private" data-i18n="tag_private">Private R&amp;D</span>
+          </div>
+          <p data-i18n="p1_d">
+            End-to-end predictive early warning system for industrial environmental hazards combining ESP32 sensor streams, FastAPI ingestion, Scikit-learn anomaly/risk models, and a real-time Next.js dashboard.
+          </p>
+          <div class="tags">
+            <span>Python</span><span>FastAPI</span><span>Scikit-learn</span><span>Next.js</span><span>ESP32</span>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="card-top">
+            <h3>Industrial Fire Prediction Hardware</h3>
+            <span class="tag tag-private" data-i18n="tag_private">Private R&amp;D</span>
+          </div>
+          <p data-i18n="p2_d">
+            ESP32 multi-sensor hardware architecture for industrial fire and electrical-hazard detection, including KiCad schematics, factory zone sensor topology, and complete Bill of Materials (BOM).
+          </p>
+          <div class="tags">
+            <span>ESP32</span><span>KiCad</span><span>PCB / Schematics</span><span>Sensors</span><span>BOM</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Core Stack -->
+    <section id="stack" class="section container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="stack_eyebrow">CORE CAPABILITIES</span>
+        <h2 data-i18n="stack_title">Tech Stack</h2>
+      </div>
+
+      <div class="stack-grid">
+        <div class="card">
+          <h3 data-i18n="s1_t">Data Science &amp; ML</h3>
+          <p>Python · Pandas · NumPy · Scikit-learn · Time-Series Modeling · Data Analytics</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="s2_t">Systems &amp; Native</h3>
+          <p>Rust · Win32 API · Direct2D · PowerShell · Performance Engineering</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="s3_t">Embedded &amp; IoT</h3>
+          <p>ESP32 · Arduino (C/C++) · KiCad PCB &amp; Schematics · Sensor Telemetry</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="s4_t">Security &amp; Web</h3>
+          <p>Security Auditing · Reverse Engineering · OSINT · FastAPI · Next.js · TypeScript</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Airbench · Atatürk University</span>
+      <div class="footer-links">
+        <a href="https://github.com/Airbench" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/Airbench/AirNotch/releases" target="_blank" rel="noopener">AirNotch Releases</a>
+        <a href="https://github.com/Airbench/AirNotch/discussions" target="_blank" rel="noopener">Discussions</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
