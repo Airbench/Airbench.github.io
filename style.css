@@ -436,6 +436,40 @@ body {
   object-fit: contain;
 }
 
+/* Email Bar */
+.email-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  background: rgba(7, 22, 43, 0.92);
+  border: 1px solid var(--border-strong);
+}
+.email-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.email-lbl {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.email-left strong {
+  font-family: var(--mono);
+  font-size: 0.96rem;
+  color: var(--sky);
+}
+.email-actions {
+  display: flex;
+  gap: 10px;
+}
+.s-badge.mail { background: linear-gradient(135deg, #ea4335, #c5221f); }
+
 /* Socials */
 .social-grid {
   display: grid;

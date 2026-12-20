@@ -11,6 +11,8 @@ const I18N = {
     connect_eyebrow: "CONNECT & SOCIALS",
     connect_title: "Find Me Online",
     connect_desc: "Open to collaborations, open-source discussions, data science & systems projects.",
+    email_lbl: "Direct Email",
+    btn_mail: "Send Email",
     hero_badge: "Data Science & Analytics · Atatürk University",
     hero_title: 'Building <span class="grad-text">low-overhead native tools</span> &amp; predictive IoT/ML systems.',
     hero_sub: "I focus on zero-bloat systems engineering in Rust, end-to-end data science & embedded telemetry, and practical cybersecurity research.",
@@ -62,6 +64,8 @@ const I18N = {
     connect_eyebrow: "SOSYAL & İLETİŞİM",
     connect_title: "Bana Ulaş",
     connect_desc: "İş birlikleri, açık kaynak projeleri, veri bilimi ve sistem mühendisliği için iletişime geçebilirsin.",
+    email_lbl: "Doğrudan E-posta",
+    btn_mail: "Mail Gönder",
     hero_badge: "Veri Bilimi ve Analitiği · Atatürk Üniversitesi",
     hero_title: '<span class="grad-text">Düşük kaynaklı yerel araçlar</span> ve öngörücü IoT/ML sistemleri geliştiriyorum.',
     hero_sub: "Rust ile sıfır bağımlılıklı sistem mühendisliği, uçtan uca veri bilimi & gömülü telemetri ve uygulamalı siber güvenlik üzerine çalışıyorum.",
@@ -167,6 +171,18 @@ async function loadLatestRelease() {
     }
   } catch (_) {}
 }
+
+document.getElementById("copyEmail")?.addEventListener("click", async () => {
+  const addr = document.getElementById("emailAddr")?.textContent || "gogdemirkaan@gmail.com";
+  const btn = document.getElementById("copyEmail");
+  try {
+    await navigator.clipboard.writeText(addr);
+    if (btn) {
+      btn.textContent = I18N[currentLang].btn_copied;
+      setTimeout(() => (btn.textContent = I18N[currentLang].btn_copy), 1800);
+    }
+  } catch (_) {}
+});
 
 document.getElementById("year").textContent = new Date().getFullYear();
 applyLang(currentLang);
