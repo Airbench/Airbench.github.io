@@ -3,6 +3,14 @@ const I18N = {
     nav_flagship: "AirNotch",
     nav_projects: "Selected Work",
     nav_stack: "Stack",
+    nav_connect: "Connect",
+    g_thermal: "Performance & Thermal",
+    g_sysmon: "System Monitor",
+    g_console: "Multi-Engine Console",
+    g_settings: "Display & VSync",
+    connect_eyebrow: "CONNECT & SOCIALS",
+    connect_title: "Find Me Online",
+    connect_desc: "Open to collaborations, open-source discussions, data science & systems projects.",
     hero_badge: "Data Science & Analytics · Atatürk University",
     hero_title: 'Building <span class="grad-text">low-overhead native tools</span> &amp; predictive IoT/ML systems.',
     hero_sub: "I focus on zero-bloat systems engineering in Rust, end-to-end data science & embedded telemetry, and practical cybersecurity research.",
@@ -46,6 +54,14 @@ const I18N = {
     nav_flagship: "AirNotch",
     nav_projects: "Projeler",
     nav_stack: "Teknolojiler",
+    nav_connect: "İletişim",
+    g_thermal: "Performans & Termal",
+    g_sysmon: "Sistem İzleyici",
+    g_console: "Çoklu Motorlu Konsol",
+    g_settings: "Ekran & VSync",
+    connect_eyebrow: "SOSYAL & İLETİŞİM",
+    connect_title: "Bana Ulaş",
+    connect_desc: "İş birlikleri, açık kaynak projeleri, veri bilimi ve sistem mühendisliği için iletişime geçebilirsin.",
     hero_badge: "Veri Bilimi ve Analitiği · Atatürk Üniversitesi",
     hero_title: '<span class="grad-text">Düşük kaynaklı yerel araçlar</span> ve öngörücü IoT/ML sistemleri geliştiriyorum.',
     hero_sub: "Rust ile sıfır bağımlılıklı sistem mühendisliği, uçtan uca veri bilimi & gömülü telemetri ve uygulamalı siber güvenlik üzerine çalışıyorum.",
@@ -88,6 +104,12 @@ const I18N = {
 };
 
 let currentLang = (navigator.language || "en").toLowerCase().startsWith("tr") ? "tr" : "en";
+let currentShot = "thermal";
+
+function updateGalleryImg() {
+  const img = document.getElementById("galleryImg");
+  if (img) img.src = `assets/airnotch/${currentLang}_${currentShot}.png`;
+}
 
 function applyLang(lang) {
   currentLang = lang;
@@ -99,7 +121,17 @@ function applyLang(lang) {
   });
   const btn = document.getElementById("langToggle");
   if (btn) btn.textContent = lang === "en" ? "TR" : "EN";
+  updateGalleryImg();
 }
+
+document.querySelectorAll(".g-tab").forEach((tab) => {
+  tab.addEventListener("click", () => {
+    document.querySelectorAll(".g-tab").forEach((t) => t.classList.remove("active"));
+    tab.classList.add("active");
+    currentShot = tab.getAttribute("data-shot") || "thermal";
+    updateGalleryImg();
+  });
+});
 
 document.getElementById("langToggle")?.addEventListener("click", () => {
   applyLang(currentLang === "en" ? "tr" : "en");

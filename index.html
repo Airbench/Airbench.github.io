@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Airbench — Data Science &amp; Native Systems</title>
-  <meta name="description" content="Airbench — Data Science & Analytics student at Atatürk University building low-overhead Rust native desktop tools (AirNotch), IoT + ML systems, and cybersecurity projects." />
+  <title>Kaan Arda Göğdemir (Airbench) — Data Science &amp; Native Systems</title>
+  <meta name="description" content="Kaan Arda Göğdemir (Airbench) — Data Science & Analytics student at Atatürk University building low-overhead Rust native desktop tools (AirNotch), IoT + ML systems, and cybersecurity projects." />
+  <meta property="og:title" content="Kaan Arda Göğdemir (Airbench) — Portfolio & AirNotch" />
+  <meta property="og:description" content="Data Science & Analytics @ Atatürk University · Rust Native Systems · IoT & ML · Cybersecurity" />
+  <meta property="og:image" content="https://airbench.github.io/assets/airnotch/social_preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -34,6 +38,7 @@
         <a href="#airnotch" data-i18n="nav_flagship">AirNotch</a>
         <a href="#projects" data-i18n="nav_projects">Selected Work</a>
         <a href="#stack" data-i18n="nav_stack">Stack</a>
+        <a href="#connect" data-i18n="nav_connect">Connect</a>
         <a href="https://github.com/Airbench" target="_blank" rel="noopener">GitHub</a>
         <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">TR</button>
       </nav>
@@ -71,6 +76,7 @@
           <span class="term-title">airbench@github — ~/workspace</span>
         </div>
         <div class="term-body">
+          <div><span class="k">Name    </span> <span class="sep">:</span> <span class="v">Kaan Arda Göğdemir</span> <span class="muted">(@Airbench)</span></div>
           <div><span class="k">Study   </span> <span class="sep">:</span> <span class="v">Data Science &amp; Analytics · Atatürk University</span></div>
           <div><span class="k">Focus   </span> <span class="sep">:</span> <span class="v">Native Systems · IoT &amp; Machine Learning · Cybersecurity</span></div>
           <div><span class="k">Stack   </span> <span class="sep">:</span> <span class="v">Rust · Python · TypeScript · C/C++ · KiCad</span></div>
@@ -105,6 +111,19 @@
         <div class="metric-box">
           <span id="statRelease" class="m-val gold">v2.2.3</span>
           <span class="m-lbl" data-i18n="m_release">Latest Release</span>
+        </div>
+      </div>
+
+      <!-- Interactive Bilingual Screenshot Gallery -->
+      <div class="gallery-wrap">
+        <div class="gallery-tabs" role="tablist" aria-label="AirNotch screenshots">
+          <button class="g-tab active" type="button" data-shot="thermal" data-i18n="g_thermal">Performance &amp; Thermal</button>
+          <button class="g-tab" type="button" data-shot="sysmon" data-i18n="g_sysmon">System Monitor</button>
+          <button class="g-tab" type="button" data-shot="console" data-i18n="g_console">Multi-Engine Console</button>
+          <button class="g-tab" type="button" data-shot="settings" data-i18n="g_settings">Display &amp; VSync</button>
+        </div>
+        <div class="gallery-stage">
+          <img id="galleryImg" src="assets/airnotch/en_thermal.png" alt="AirNotch screenshot" loading="lazy" />
         </div>
       </div>
 
@@ -209,15 +228,50 @@
         </div>
       </div>
     </section>
+    <!-- Connect & Socials -->
+    <section id="connect" class="section container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="connect_eyebrow">CONNECT &amp; SOCIALS</span>
+        <h2 data-i18n="connect_title">Find Me Online</h2>
+        <p data-i18n="connect_desc">Open to collaborations, open-source discussions, data science &amp; systems projects.</p>
+      </div>
+
+      <div class="social-grid">
+        <a class="social-card" href="https://www.linkedin.com/in/kaan-arda-g%C3%B6%C4%9Fdemir/" target="_blank" rel="noopener">
+          <span class="s-badge li">in</span>
+          <div><strong>LinkedIn</strong><span>Kaan Arda Göğdemir</span></div>
+        </a>
+        <a class="social-card" href="https://www.youtube.com/@Kaan_Arda_G%C3%B6%C4%9Fdemir" target="_blank" rel="noopener">
+          <span class="s-badge yt">▶</span>
+          <div><strong>YouTube</strong><span>@Kaan_Arda_Göğdemir</span></div>
+        </a>
+        <a class="social-card" href="https://discord.com/users/677535046068076620" target="_blank" rel="noopener">
+          <span class="s-badge dc">DC</span>
+          <div><strong>Discord</strong><span>Direct Profile</span></div>
+        </a>
+        <a class="social-card" href="https://www.instagram.com/kaan_arda_gogdemir" target="_blank" rel="noopener">
+          <span class="s-badge ig">IG</span>
+          <div><strong>Instagram</strong><span>@kaan_arda_gogdemir</span></div>
+        </a>
+        <a class="social-card" href="https://myanimelist.net/profile/Airbench" target="_blank" rel="noopener">
+          <span class="s-badge mal">MAL</span>
+          <div><strong>MyAnimeList</strong><span>/profile/Airbench</span></div>
+        </a>
+        <a class="social-card" href="https://openani.me/profile/7280146407321768424" target="_blank" rel="noopener">
+          <span class="s-badge oa">OA</span>
+          <div><strong>OpenAnime</strong><span>Profile</span></div>
+        </a>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>© <span id="year"></span> Airbench · Atatürk University</span>
+      <span>© <span id="year"></span> Kaan Arda Göğdemir (Airbench) · Atatürk University</span>
       <div class="footer-links">
         <a href="https://github.com/Airbench" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/kaan-arda-g%C3%B6%C4%9Fdemir/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/Airbench/AirNotch/releases" target="_blank" rel="noopener">AirNotch Releases</a>
-        <a href="https://github.com/Airbench/AirNotch/discussions" target="_blank" rel="noopener">Discussions</a>
       </div>
     </div>
   </footer>
